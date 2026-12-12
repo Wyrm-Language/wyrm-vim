@@ -73,3 +73,7 @@ try: risky() catch RuntimeError as e: pass
 #                               ^^ wyrmInclude
 # TODO: more
 # ^^^^ wyrmTodo
+x isa int
+# ^^^ wyrmOperatorWord
+x is y
+# ^^ wyrmOperatorWord

@@ -33,7 +33,7 @@ syn keyword wyrmConcurrency   emit signal task thread
 syn keyword wyrmKeyword       do
 syn keyword wyrmStorage       var slot
 syn keyword wyrmStorageClass  static with
-syn keyword wyrmOperatorWord  and or not in is
+syn keyword wyrmOperatorWord  and or not in is isa
 syn match   wyrmSlotOption    "\<\%(setter\|getter\)\>\ze\s*=[^=]"
 
 " Declarations: `fn name`, `fn [A, B] name`, `co name`, `class Name(Parent)`.
